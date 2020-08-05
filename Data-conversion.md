@@ -22,7 +22,8 @@ The translation reaction is commonly represented in Reactome as the event where 
 **Example of a positive regulation of the translation of a protein.** The REG-RNA complex up-regulates the protein. Depending on the active state of the protein, the effect is either an up-regulation of the protein's activity (1) or an up-regulation of the protein's quantity by expression (2). The biological mechanism is defined as a "translation regulation".
 
 ## Catalysis reaction pattern
+The catalysis reaction is commonly represented in Reactome as the event where a catalyst causes or accelerates a reaction. This can lead to the up-regulation of the activity of the reaction's product and/or the down-regulation of the activity of the reaction's reactant.
 
 
 ![Catalysis](https://github.com/vtoure/causal-extractor/blob/development/wiki/images/catalysis.svg)  
-**Example of a positive regulation of the catalysis of a protein
+**Example of causal interactions inferred from a catalysed reaction depending on the activity of the reactant and product.**
